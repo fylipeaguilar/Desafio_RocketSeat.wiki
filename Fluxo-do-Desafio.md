@@ -19,4 +19,8 @@
 * Primeiramente criamos uma basta "src" dentro da pasta do "backend";
 * Na sequência criamos o arquivo "server.js";
 
-_**Nota**_: para não precisar ficar reiniciando o serviço do "server.js", estamos o serviço com o comando `npm install nodemon -D`
+_**Nota**_: para não precisar ficar reiniciando o serviço do "server.js", estamos o serviço com o comando `npm install nodemon -D`. O "-D" especifica que é só para quando rodarmos pelo desenvolvimento.
+
+## Instalando um banco de dados (cluster free) no MongoDB Atlas (https://cloud.mongodb.com).
+
+* Criei um servidor chamado SemanaOmniStack
